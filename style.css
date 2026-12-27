@@ -1,0 +1,103 @@
+* {
+    font-family: "Metrophobic", sans-serif;
+}
+
+.counter {
+    border: black 5px solid;
+    padding: 25px;
+    margin: 30px 15px;
+}
+
+h2 {
+    margin: 0;
+    font-size: 2em;
+    padding-bottom: 10px;
+    border-bottom: black 2px solid;
+}
+
+.counter_number, .counter_action, .counter_operator, .add_counter_inputs, .add_counter_controls, .container_color_select {
+    width: 100%;
+    display: inline-flex;
+    justify-content: space-between;
+}
+
+.counter_number {
+    font-size: 1.3em;
+    margin: 10px 0px;
+}
+
+.counter_operator {
+    width: 20%;
+    align-content: center;
+}
+
+.operator {
+    font-size: 2.5em;
+}
+
+.delete {
+    color: red;
+}
+
+button {
+    border: none;
+    background-color: white;
+    font-size: 1.2em;
+    padding: 0;
+}
+
+.container_add_counter_button {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.container_add_counter {
+    width: 50%;
+    justify-self: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.container_add_counter input, .container_add_counter button  {
+    border: black 2px solid;
+    padding: 5px;
+    font-size: 2em;
+    color: black;
+    box-sizing: border-box;
+}
+
+.add_counter_inputs button {
+    padding: 5px 25px;
+}
+
+.container_add_counter_controls {
+    width: 100%;
+    display: inline-flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.add_counter_controls {
+    width: 40%;
+}
+
+.add_counter_controls button {
+    font-size: 1.5em;
+    background-color: black;
+    color: white;
+    padding: 5px 10px;
+}
+
+#add_counter {
+    font-size: 2em;
+}
+
+.hidden {
+    display: none;
+}
+
+.required {
+    border: red 2px solid !important;
+}

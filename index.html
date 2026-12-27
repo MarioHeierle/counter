@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Counter</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Metrophobic&display=swap" rel="stylesheet">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon.png">
+</head>
+<body>
+  <div id="list"></div>
+  <div class="container_add_counter_button">
+    <button id="add_counter">ADD COUNTER</button>
+  </div>
+  <div class="container_add_counter hidden" id="container_add_counter">
+    <input id="name" placeholder="Name">
+    <input id="goal" placeholder="Goal" type="number">
+    <button id="color">Color</button>
+    <div class="container_add_counter_controls">
+      <div class="add_counter_controls">
+        <button id="hide">Hide</button>
+        <button id="add">Add</button>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
